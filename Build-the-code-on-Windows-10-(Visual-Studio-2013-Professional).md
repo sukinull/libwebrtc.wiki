@@ -1,0 +1,67 @@
+# Download and install depot_tools
+1. Install [MS Visual Studio Express 2013 for Desktop](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop)
+
+1. Download [depot_tools](https://src.chromium.org/svn/trunk/tools/depot_tools.zip) for windows
+
+1. Extract depot_tools.zip to C:\Build\
+
+1. Add depot_tools folder to your environmental variables PATH [*1](#note1)
+
+ ```
+ set PATH=%PATH%;C:\Build\depot_tools
+ ```
+1. I also set as global variables
+
+ ```
+ DEPOT_TOOLS_WIN_TOOLCHAIN=0
+ GYP_GENERATORS=msvs-ninja,ninja
+ GYP_MSVS_VERSION=2013e
+ # for Visual Studio Pro set GYP_MSVS_VERSION=2013
+ ```
+
+# Download source code
+1. Open a windows cmd shell **with Administrator** and create webrtc-checkout folder
+
+ ```
+ mkdir webrtc-checkout
+ cd webrtc-checkout
+ ```
+1. Set necessary environmental variables, if you didn't set them in global
+
+ ```
+ set DEPOT_TOOLS_WIN_TOOLCHAIN=0
+ set GYP_GENERATORS=msvs-ninja,ninja
+ set GYP_MSVS_VERSION=2013e
+ ```
+1. Configure gclient to download webrtc code
+
+ ```
+ cd webrtc-checkout
+ # My path is C:\Build\webrtc-checkout\
+ fetch webrtc
+ ```
+1. Download webrtc and dependencies (this may take a while). Running this command twice ensures you have all dependencies (ipop-project thinks, and I believe)
+
+ ```
+ gclient sync --force
+ gclient sync --force
+ ```
+
+# Building the code
+1. Generate Visual Studio solution files
+
+ ```
+ gclient runhooks --force
+ ```
+1. WIN32
+
+ ```
+ python webrtc/build/gyp_webrtc -Dtarget_arch=ia32 -DOS=win
+ ninja -C out/Debug
+ ninja -C out/Release
+ ```
+
+***
+
+# Notes
+*1)<a name="note1"/> depot_tools should put at the first
