@@ -4,4 +4,4 @@ This page holds stable documentation on how to configure and build webrtc on pla
 ***
 # Notes
 * Building the code
- * Windows
+ * [Windows](Build-the-code-on-Windows-10-(Visual-Studio-2013-Professional))
