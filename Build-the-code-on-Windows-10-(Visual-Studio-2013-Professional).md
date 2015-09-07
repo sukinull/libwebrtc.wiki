@@ -1,3 +1,6 @@
+# READ THIS !!!
+This document works fine with webrtc commit: 9eb1365939683cc5462a5359344148efb7d84f97
+
 # Download and install depot_tools
 1. Install [MS Visual Studio Express 2013 for Desktop](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop)
 
