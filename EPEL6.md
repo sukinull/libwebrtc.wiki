@@ -20,3 +20,10 @@
  pulseaudio-libs-devel
  systemd-devel
  ```
+
+# LINUX, #SIGN
+
+Do this before you build -_-
+```
+chmod u+x  ./talk/build/build_jar.sh
+```
