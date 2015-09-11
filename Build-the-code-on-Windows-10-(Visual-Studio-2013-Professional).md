@@ -11,7 +11,7 @@ This document works fine with webrtc commit: 9eb1365939683cc5462a5359344148efb7d
 1. Add depot_tools folder to your environmental variables PATH [*1](#note1)
 
  ```
- set PATH=%PATH%;C:\Build\depot_tools
+ set C:\Build\depot_tools;PATH=%PATH%
  ```
 1. I also set as global variables
 
