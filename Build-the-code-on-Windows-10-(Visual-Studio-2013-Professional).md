@@ -35,6 +35,7 @@ This document works fine with webrtc commit: 9eb1365939683cc5462a5359344148efb7d
  set DEPOT_TOOLS_WIN_TOOLCHAIN=0
  set GYP_GENERATORS=msvs-ninja,ninja
  set GYP_MSVS_VERSION=2013e
+ set WindowsSdkDir=C:\Program Files (x86)\Windows Kits\8.1
  ```
 1. Configure gclient to download webrtc code
 
