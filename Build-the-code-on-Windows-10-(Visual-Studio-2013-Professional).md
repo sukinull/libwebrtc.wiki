@@ -29,12 +29,14 @@ This document works fine with webrtc commit: 9eb1365939683cc5462a5359344148efb7d
  mkdir webrtc-checkout
  cd webrtc-checkout
  ```
-1. Set necessary environmental variables, if you didn't set them in global
+1. Set necessary environmental variables, if you didn't set them in global [*2](#note2)
 
  ```
  set DEPOT_TOOLS_WIN_TOOLCHAIN=0
  set GYP_GENERATORS=msvs-ninja,ninja
  set GYP_MSVS_VERSION=2013e
+
+ set GYP_MSVS_OVERRIDE_PATH=C:\Program Files (x86)\Microsoft Visual Studio 12.0
  set WindowsSdkDir=C:\Program Files (x86)\Windows Kits\8.1
  ```
 1. Configure gclient to download webrtc code
@@ -69,3 +71,4 @@ This document works fine with webrtc commit: 9eb1365939683cc5462a5359344148efb7d
 
 # Notes
 *1)<a name="note1"/> depot_tools should put at the first
+*2)<a name="note2"/> GYP_MSVS_OVERRIDE_PATH & WindowsSdkDir may help in some situation
