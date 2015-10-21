@@ -65,10 +65,30 @@
  ninja -C out/Release
  ```
 
-2. If you don't need Video and Audio
+# If you don't need Video and Audio(TODO: highly under test)
+ 1. comments HAVE_WEBRTC_VIDEO in ./talk/build/common.gypi
 
+ 2. patch ./talk/media/webrtc/webrtcvideocapturerfactory.cc
  ```
- TODO
+--- ./talk/media/webrtc/webrtcvideocapturerfactory.cc.orig	2015-10-21 19:05:44.557046601 +0800
++++ ./talk/media/webrtc/webrtcvideocapturerfactory.cc	2015-10-21 19:10:33.673506909 +0800
+@@ -32,12 +32,16 @@
+ namespace cricket {
+ 
+ VideoCapturer* WebRtcVideoDeviceCapturerFactory::Create(const Device& device) {
++#if defined(HAVE_WEBRTC_VIDEO)
+   rtc::scoped_ptr<WebRtcVideoCapturer> capturer(
+       new WebRtcVideoCapturer());
+   if (!capturer->Init(device)) {
+     return NULL;
+   }
+   return capturer.release();
++#else
++  return NULL;
++#endif
+ }
+ 
+ }  // namespace cricket
  ```
 
 ***
