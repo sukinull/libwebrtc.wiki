@@ -43,9 +43,33 @@
 4. fetch webrtc, source [*1](#note1) shows 3.52 is most stable(?)
 
  ```
+ mkdir webrtc-checkout
+ cd webrtc-checkout
  fetch webrtc
  ```
 
+5. Download libwebrtc and dependencies
+
+ ```
+ gclient sync --force
+ gclient sync --force
+ ```
+
+# Build
+
+1. Very straightforward
+
+ ```
+ gclient runhooks --force
+ ninja -C out/Debug
+ ninja -C out/Release
+ ```
+
+2. If you don't need Video and Audio
+
+ ```
+ TODO
+ ```
 
 ***
 
