@@ -25,5 +25,7 @@
 
 Do this before you build -_-
 ```
-chmod u+x  ./talk/build/build_jar.sh
+sudo yum install java-1.7.0-openjdk-devel git subversion pkg-config make gcc gcc-c++ python
+sudo yum install expat-devel gtk2-devel nss-devel openssl-devel
+
 ```
