@@ -21,11 +21,33 @@
  systemd-devel
  ```
 
-# LINUX, #SIGN
+# EPEL 7 Only, (CentOS 7, Scientific Linux 7, RedHat 7)
 
-Do this before you build -_-
-```
-sudo yum install java-1.7.0-openjdk-devel git subversion pkg-config make gcc gcc-c++ python
-sudo yum install expat-devel gtk2-devel nss-devel openssl-devel
+1. Download latest depot_tools
 
-```
+ ```
+ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git
+ ```
+2. Add depot_tools folder to your environmental variables PATH
+
+ ```
+ export PATH=$HOME/Build/depot_tools:$PATH
+ export JAVA_HOME=/usr/lib/jvm/java-1.8.0
+ export GYP_DEFINES="use_openssl=1"
+ ```
+3. (Optional) For 32-bit compilation set target_arch [*1](#note1)
+
+ ```
+ export GYP_DEFINES="$GYP_DEFINES target_arch=ia32"
+ ```
+4. fetch webrtc, source [*1](#note1) shows 3.52 is most stable(?)
+
+ ```
+ fetch webrtc
+ ```
+
+
+***
+
+# Notes
+*1)<a name="note1"/> Is not tested. Source is here <a href="https://github.com/ipop-project/documentation/wiki/Building-the-code-for-Linux">Building the code for Linux</a>
