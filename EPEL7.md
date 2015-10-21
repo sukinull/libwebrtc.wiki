@@ -66,7 +66,9 @@
  ```
 
 # If you don't need Video and Audio(TODO: highly under test)
- 1. comments HAVE_WEBRTC_VIDEO in ./talk/build/common.gypi
+ 1. comments HAVE_WEBRTC_VIDEO in 
+  * chromium/src/third_party/libjingle/source/talk/build/common.gypi
+  * chromium/src/third_party/libjingle/libjingle.gyp
 
  2. patch ./talk/media/webrtc/webrtcvideocapturerfactory.cc
  ```
