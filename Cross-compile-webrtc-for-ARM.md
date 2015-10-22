@@ -37,7 +37,7 @@ See this first, [EPEL7](https://github.com/sukinull/libwebrtc/wiki/EPEL7)
 3. Set up environmental variables
 
  ```
- export PATH="$(pwd)/depot_tools:$PATH"
+ export PATH=$HOME/Build/depot_tools:$PATH
  export JAVA_HOME=/opt/jdk-7-oracle-armhf/
  export GYP_DEFINES="target_arch=arm arm_version=6 arm_neon=0 arm_float_abi=hard"
  export GYP_CROSSCOMPILE=1
