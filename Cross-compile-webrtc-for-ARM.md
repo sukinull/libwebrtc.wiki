@@ -40,6 +40,7 @@ See this first, [EPEL7](https://github.com/sukinull/libwebrtc/wiki/EPEL7)
  export PATH="$(pwd)/depot_tools:$PATH"
  export JAVA_HOME=/opt/jdk-7-oracle-armhf/
  export GYP_DEFINES="target_arch=arm arm_version=6 arm_neon=0 arm_float_abi=hard"
+ export GYP_CROSSCOMPILE=1
  export CC=arm-linux-gnueabihf-gcc
  export CXX=arm-linux-gnueabihf-g++
  export AR=arm-linux-gnueabihf-ar
