@@ -8,7 +8,7 @@ See this first, [EPEL7](https://github.com/sukinull/libwebrtc/wiki/EPEL7)
    Unpack into /opt/jdk-7-oracle-armhf as $JAVA_HOME
  * Get packages
   ```
-  sudo yum install binutils-arm-linux-gnu gcc-arm-linux-gnu 
+  sudo yum install binutils-arm-linux-gnu gcc-arm-linux-gnu redhat-lsb
   sudo yum install debootstrap qemu-system-arm
   ```
 
