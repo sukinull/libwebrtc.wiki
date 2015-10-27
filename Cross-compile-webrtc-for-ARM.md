@@ -26,7 +26,7 @@
         echo "export PATH=/opt/rpi_tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian-x64/bin:\$PATH" | sudo tee /etc/profile.d/rpi_tools.sh
         source /etc/profile
 
- * Build sysroot : 
+ * Build sysroot : [*2](#note2)
 
         sudo apt-get install qemu-user-static debootstrap
         sudo debootstrap --arch armhf --foreign --include=g++,libasound2-dev,libpulse-dev,libudev-dev,libexpat1-dev,libnss3-dev,libgtk2.0-dev wheezy rootfs
@@ -55,6 +55,7 @@
 ***
 
 # Notes
+
 *1)<a name="note1"/> Use shipped clang
 
-
+*2)<a name="note2"/> Use [qemu-arm to chroot arm distribution](http://coldnew.github.io/blog/2013/06-27_dc09c/)
