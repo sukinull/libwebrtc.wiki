@@ -7,22 +7,23 @@
   You know, Linux distributions are conflict. Even Ubuntu(Especially Ubuntu), version to version may result in building complex software Success or Fail.
   Here are the validated distributions:
        
-        lsb_release -a
+  >         lsb_release -a
 
-        No LSB modules are available.
-        Distributor ID:	Ubuntu
-        Description:	Ubuntu 15.04
-        Release:	15.04
-        Codename:	vivid
+  >         No LSB modules are available.
+  >         Distributor ID:	Ubuntu
+  >         Description:	Ubuntu 15.04
+  >         Release:	15.04
+  >         Codename:	vivid
 
-   and
+  or 
+  
+  >        lsb_release -a
 
-       lsb_release -a
-       LSB Version:	:core-4.1-amd64:core-4.1-noarch:cxx-4.1-amd64:cxx-4.1-noarch:desktop-4.1-amd64:desktop-4.1-noarch:languages-4.1-amd64:languages-4.1-noarch:printing-4.1-amd64:printing-4.1-noarch
-       Distributor ID:	CentOS
-       Description:	CentOS Linux release 7.1.1503 (Core) 
-       Release:	7.1.1503
-       Codename:	Core
+  >        LSB Version:	:core-4.1-amd64:core-4.1-noarch:cxx-4.1-amd64:cxx-4.1-noarch:desktop-4.1-amd64:desktop-4.1-noarch:languages-4.1-amd64:languages-4.1-noarch:printing-4.1-amd64:printing-4.1-noarch
+  >        Distributor ID:	CentOS
+  >        Description:	CentOS Linux release 7.1.1503 (Core) 
+  >        Release:	7.1.1503
+  >        Codename:	Core
 
  * Install Toolchain : [*3](#note3)
 
