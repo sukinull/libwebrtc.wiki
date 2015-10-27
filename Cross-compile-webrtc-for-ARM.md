@@ -5,7 +5,7 @@
  * The environment
   
   You know, Linux distributions are conflict. Even Ubuntu(Especially Ubuntu), version to version may result in building complex software Success or Fail.
-  Here is the validated version:
+  Here are the validated distributions:
        
         lsb_release -a
 
@@ -15,8 +15,16 @@
         Release:	15.04
         Codename:	vivid
 
+   and
 
- * Install Toolchain : 
+       lsb_release -a
+       LSB Version:	:core-4.1-amd64:core-4.1-noarch:cxx-4.1-amd64:cxx-4.1-noarch:desktop-4.1-amd64:desktop-4.1-noarch:languages-4.1-amd64:languages-4.1-noarch:printing-4.1-amd64:printing-4.1-noarch
+       Distributor ID:	CentOS
+       Description:	CentOS Linux release 7.1.1503 (Core) 
+       Release:	7.1.1503
+       Codename:	Core
+
+ * Install Toolchain : [*3](#note3)
 
         sudo git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git /opt/depot_tools
         echo "export PATH=/opt/depot_tools:\$PATH" | sudo tee /etc/profile.d/depot_tools.sh
@@ -56,6 +64,8 @@
 
 # Notes
 
-*1)<a name="note1"/> Use shipped clang
+*1)<a name="note1" /> Use shipped clang
 
-*2)<a name="note2"/> Use [qemu-arm to chroot arm distribution](http://coldnew.github.io/blog/2013/06-27_dc09c/)
+*2)<a name="note2" /> Use [qemu-arm to chroot arm distribution](http://coldnew.github.io/blog/2013/06-27_dc09c/)
+
+*3)<a name="note3" /> rpi_tools provides arm-linux-gnueabihf-as, this is most important
