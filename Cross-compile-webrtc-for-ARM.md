@@ -8,6 +8,7 @@
   Here is the validated version:
        
         lsb_release -a
+
         No LSB modules are available.
         Distributor ID:	Ubuntu
         Description:	Ubuntu 15.04
