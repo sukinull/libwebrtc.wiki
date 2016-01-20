@@ -53,7 +53,7 @@ This document works fine with webrtc commit: 9eb1365939683cc5462a5359344148efb7d
  gclient sync --force
  ```
 
-# Building the code
+# Building the code (from src folder)
 1. Generate Visual Studio solution files
 
  ```
